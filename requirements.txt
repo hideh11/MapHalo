@@ -1,0 +1,5 @@
+# Alternative to Start.bat for developers using a Python 3.12 virtual environment.
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+shiboken6==6.10.3
+PySide6-Essentials==6.10.3
